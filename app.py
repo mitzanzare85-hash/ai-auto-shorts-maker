@@ -17,10 +17,12 @@ st.set_page_config(
 st.title("🎬 AI Auto Shorts Maker")
 st.write("Convert Long Videos Into Short Videos")
 
+
 video = st.file_uploader(
     "Upload Your Long Video",
     type=["mp4", "mov", "mkv"]
 )
+
 
 duration = st.selectbox(
     "Select Each Short Duration",
