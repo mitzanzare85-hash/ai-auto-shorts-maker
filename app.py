@@ -1,5 +1,12 @@
 
 import streamlit as st
+st.set_page_config(
+    page_title="Viral Shorts AI",
+    page_icon="🎬",
+    layout="wide"
+)
+
+st._config.set_option("server.maxUploadSize", 500)
 import cv2
 import os
 import tempfile
